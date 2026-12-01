@@ -1,4 +1,4 @@
-# green_House-autopilot
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3aa6383d-e5ad-414c-9e77-afb229cc8591" /># green_House-autopilot
 
 integrantes: 
 Fatima Sarahi Sanchez Nuñez
@@ -46,5 +46,8 @@ se programa el eps 32 con el codigo que se encuentra aquí mismo en los archivos
 
 
 ![Diagrama del Circuito](green-house-autopilot.png)
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d58d204f-83f4-4f82-a33b-a9a69f9c2f66" />
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/eb40c331-d2be-47ee-add2-e7bf927eb313" />
 
 https://docs.google.com/spreadsheets/d/1CdBYV8lDUHNW7MqELdtnotDMu8n3hsPO1YeOI1YMnqg/edit?usp=sharing
